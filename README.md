@@ -1,6 +1,6 @@
 # Sure Again?
 
-> Are you sure, or did you just delete the word “maybe”?
+## Is your agent really giving you 100%? Make it fight its first draft.
 
 A one-file Agent Skill that makes an AI question its own answer before sending. It looks for a concrete reason to change its mind, then stops when the conclusion holds up across three consecutive reviews.
 
