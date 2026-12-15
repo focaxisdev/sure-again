@@ -2,6 +2,8 @@
 
 ## 你的 Agent 真的發揮了 100%，還是只把「可能」兩個字刪掉了？
 
+![Sure Again? 海報：I’M MAYBE RIGHT. 中的 MAYBE 被紅筆劃掉](sure-again-poster.png)
+
 一個只有一份 `SKILL.md` 的小工具。讓 AI 送出前找個具體理由反駁自己，連續三輪沒改口才定稿。
 
 [English](README.md) · [查看 Skill](SKILL.md) · [下載版本](https://github.com/focaxisdev/sure-again/releases)
