@@ -2,6 +2,8 @@
 
 ## Is your agent giving you 100%, or did it just delete “maybe”?
 
+![Sure Again? poster: the word MAYBE is crossed out in red in I’M MAYBE RIGHT.](sure-again-poster.png)
+
 A one-file Agent Skill that makes an AI question its own answer before sending. It looks for a concrete reason to change its mind, then stops when the conclusion holds up across three consecutive reviews.
 
 [繁體中文](README.zh-TW.md) · [Read the skill](SKILL.md) · [Download a release](https://github.com/focaxisdev/sure-again/releases)
